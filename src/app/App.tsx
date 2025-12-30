@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import svgPaths from "../imports/svg-x31svedxjs";
 import imgNoise from "../assets/noise.png";
-// import imgNoise from "../assets/noise.png";
 
 function Group1() {
   return (
